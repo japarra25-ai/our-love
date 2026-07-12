@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #ffd6e7, #fff);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh
+}
+
+.screen {
+    position: absolute;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+    max-width: 700px;
+    width: 90%;
+    text-align: center;
+    display: none
+}
+
+.active {
+    display: block
+}
+
+button {
+    padding: 12px 25px;
+    border: 0;
+    border-radius: 12px;
+    background: #ff4f8b;
+    color: #fff;
+    cursor: pointer;
+    margin: 10px
+}
+
+img {
+    width: 360px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 16px
+}
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: f 8s linear forwards
+}
+
+@keyframes f {
+    to {
+        transform: translateY(-120vh);
+        opacity: 0
+    }
+}
